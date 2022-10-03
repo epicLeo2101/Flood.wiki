@@ -1,1 +1,1 @@
-Welcome to the MapnameIS wiki!
+Welcome to the Flood wiki!
