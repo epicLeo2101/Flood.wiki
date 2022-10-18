@@ -1,7 +1,7 @@
 
 ### Before <br /> ![Flood (greymapping)](https://user-images.githubusercontent.com/91509500/196350019-d1e5efae-a302-45e7-a359-2132fc62fc8c.png)
 
-### After
+### After 
 ![Greymap_03](https://user-images.githubusercontent.com/91509500/196350031-8281b00d-a37f-427a-b5f1-002e0cabb2f2.png) <br />
 
 It's hard to see, but the major difference I made with the map is adding a new level and adding secrets underwater. Furthermore, submerging and emerging should be relatively easy and not waste too much time. Although, in the middle of the map I haven't made it easier to encourage the player to use the alternative options to flank or escape the enemy. If they like to emerge from the water it will take a full second to step ground. <br />
