@@ -4,7 +4,7 @@
 ![Playtest 2](https://user-images.githubusercontent.com/91509500/197360996-4ff05aaa-87ef-4276-b074-6cdbea42fe70.png)
 <br> <br>
 
-### To simplify this data. My map was hard to maneuver, lack of cover, and did not have many landmarks. Thus, That are the main changes I made for my level. <be>
+To simplify this data. My map was hard to maneuver, lack of cover and did not have many landmarks. Thus, That are the main changes I made for my level. <be>
 
 # Changes <br>
 ![Changes](https://user-images.githubusercontent.com/91509500/197361260-15e0f1a3-ea14-4caf-93e6-1fe1fbfa5de1.jpg) <be> <be>
