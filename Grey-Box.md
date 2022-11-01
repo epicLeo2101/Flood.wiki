@@ -11,6 +11,7 @@ I change the sketches again before diving towards making the map. Because as I s
 
 This is the map I have so far. And comparing it to the sketch, I have followed it through. Yet, there definitely be some changes in the map. That'll either be minor or big changes towards it. For example, I may be thinking of not making the middle section 50% water and maybe 30% water. <br />
 
-<br />****For a walkthrough of my Level, I made a short video, explaining it more. <br />
+<br />
+**For a walkthrough of my Level, I made a short video, explaining it more.** <br />
 https://www.youtube.com/watch?v=oYKbS5kKZ4E
 
