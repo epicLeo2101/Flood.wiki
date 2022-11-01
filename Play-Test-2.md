@@ -17,7 +17,7 @@ Yet, my spawn locations were the major issue of my map that my testers made clea
 "I would reposition a couple of spawns as I had a couple times I spawned into combat or someone spawned in front of me while I was in combat." <br>
 "I think the spawn locations need to be improved upon, and maybe just widen the map a bit on some parts I guess." <br><br>
 ## Solution <br>
-So as shown below I have tried to hide the spawn points in locations that have either cover surrounding them or hidden in places that most players rarely go. Despite this, it was a tricky feat for my map to be small. <br>
+So as shown below I have tried to hide the spawn points in locations that have either cover surrounding them or hidden in places that most players rarely go. Despite this, it was a tricky feat because my map is small. <br>
 ![Spawn location (2)](https://user-images.githubusercontent.com/91509500/199142953-69eac36d-e558-4217-a4e0-d5ce82403401.png)
 ![Untitled](https://user-images.githubusercontent.com/91509500/199142973-e9c01fbb-5773-48d0-8289-a9cb216e1ebc.jpg)
 ![Untitled (1)](https://user-images.githubusercontent.com/91509500/199142991-f5af7ebd-30c4-453b-8774-29a5b7c528e3.jpg)<br><br>
