@@ -12,7 +12,7 @@ The Major Problem my level have is... <br> <br>
 ![Play test results (3)](https://user-images.githubusercontent.com/91509500/199140442-b5322ed2-3d6c-43f1-99f7-92aa04290174.png) <br>
 
 The issues are the spawn locations I have for the players and trouble seeing the area for the lack of it. <br><br>
-Yet, my spawn locations were the major issue of my map that my testers made clear in the comments: <br>
+Yet, my spawn locations were the major issue of my map that my testers made clear in the comments: <br><br>
 "I spawned and died right away a lot, maybe adding more spawn points would help this" <br>
 "I would reposition a couple of spawns as I had a couple times I spawned into combat or someone spawned in front of me while I was in combat." <br>
 "I think the spawn locations need to be improved upon, and maybe just widen the map a bit on some parts I guess." <br><br>
