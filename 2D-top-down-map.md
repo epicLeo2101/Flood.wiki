@@ -1,5 +1,5 @@
 # Rough Sketch <br />
-![20221003_175359](https://user-images.githubusercontent.com/91509500/193716233-a7dbca34-7fa1-445a-adbc-fa09a8b9bb2e.jpg)<br /><br />
+![20221003_175359](https://user-images.githubusercontent.com/91509500/193716233-a7dbca34-7fa1-445a-adbc-fa09a8b9bb2e.jpg) {P.S. its paint smudge}<br /><br />
 # Polish Sketched Design <br />
 FLOOD Ground floor <br />
 ![Flood](https://user-images.githubusercontent.com/91509500/193717018-774b5ada-6514-4f1e-8079-675c1d28c158.png)<br />
