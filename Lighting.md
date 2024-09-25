@@ -3,7 +3,7 @@
 My goal was to make the landmarks visible and clear without breaking the emersion and casting interesting shadows, even underwater. However, it should not be too distracting to the players.
 <br />
 ![Something 2](https://user-images.githubusercontent.com/91509500/197690806-ad9d3713-0229-42da-81a6-9bbbb8ae8c2c.jpg) <br /> 
-Having a broken ceiling is a good excuse to light the room without the emersion breaking. <br /> <br />
+Having a broken ceiling is a good excuse to light the room without the emersion breaking and explain how all the water flooded the dungeon. <br /> <br />
 
 # Guidance and orientation. <br />
 
