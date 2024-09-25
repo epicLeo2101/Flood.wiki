@@ -23,4 +23,4 @@ Another improvement I made in my map is creating interesting geometry. This map 
 
 ![Greymap_05](https://user-images.githubusercontent.com/91509500/196353882-67e6c020-ce61-4e34-a640-6b7264c55f03.png) <br />
 
-Verticality is the final improvement I made to my map, in addition to filling the map with a more intriguing layout. My purpose in these layouts is to give the players the opportunity to go up or down as quickly as going right or left and maneuvering around if possible. Quite swiftly too. Despite the added water. However, the ones that do slow you down, like going over or under the waterfall. Have powerful weapons to composite and reward the player for the long and risky journey.
+Verticality is the final improvement I made to my map, in addition to filling it with a more intriguing layout. My purpose in these layouts is to give players the opportunity to go up or down as quickly as going right or left, and maneuver around, if possible—quite swiftly, too, despite the added water. However, the areas that do slow you down, like going over or under the waterfall, have powerful weapons to compensate and reward the player for the long and risky journey.
