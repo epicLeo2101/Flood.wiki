@@ -11,4 +11,4 @@ I used light to help guide players to certain secrets and alternative routes if 
 
 ![Something 3](https://user-images.githubusercontent.com/91509500/197691534-4ad03ab8-dcbf-44e3-b672-1b2993f82280.jpg)  <br />
 
-The tiles are blue thus I made one glow blue and for the red glow, I tried to mimic the light of a fire torch. Although is a little exaggerated.
+The tiles are blue thus I made one glow blue and for the red glow, I tried to mimic the light of a fire torch. Although is a little exaggerated. My reasoning is simply to get the player's attention to seek out these secrets.
