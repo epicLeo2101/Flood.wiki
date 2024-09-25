@@ -1,4 +1,4 @@
-One of my first inspirations for making the level this level came from playing the first level of Quake. I thought swimming around and finding extra secrets were unique because players will go up for a strategic advantage. However, with the murky water, the players now have the option to go down.
+One of my first inspirations for making the level this level came from playing the first level of Quake. I thought swimming around and finding extra secrets were unique because players would rise for a strategic advantage. However, with the murky water, the players now have the option to go down.
 <br />
 ![alt text](https://static.wikia.nocookie.net/quake/images/3/3b/DM3_Sketch.jpg/revision/latest/scale-to-width-down/1000?cb=20150118231158) 
 
@@ -10,7 +10,7 @@ Therefore I have been playing levels with water in them, furthering my ideas in 
 
 ![map_nuances 0](https://user-images.githubusercontent.com/91509500/199134175-22d10f20-a814-4282-a834-1e4cab8dc78c.jpg) <br />
 
-I then tried to see how they were used in the multiplayer aspect and wondered how can I share the same experience at my level. Thus expired me to make make a grim flooded map. That has half the map that can be submerged underwater. <br />
+I then tried to see how they were used in the multiplayer aspect and wondered how I shared the same experience at my level. Thus, it inspired me to make a grim flooded map. That has half the map submerged underwater. <br />
 # Theme  <br />
 
 ![Untitled](https://user-images.githubusercontent.com/91509500/199135298-f805d0be-6394-4a41-9bbb-56afe03b047b.png)
